@@ -9,16 +9,7 @@ berada pada folder `lib/main.dart`.
 
 ------------------------------------------------------------------------
 
-## 📌 Informasi Project
-
--   **Nama Project** : APLIKASI_2306013\
--   **Framework** : Flutter\
--   **Bahasa Pemrograman** : Dart\
--   **Tipe Aplikasi** : Multi-Platform (Mobile, Web, Desktop)
-
-------------------------------------------------------------------------
-
-## 📁 Struktur Folder Utama
+## Struktur Folder Utama
 
     aplikasi_2306013/
     │
@@ -53,7 +44,7 @@ berada pada folder `lib/main.dart`.
 
 ------------------------------------------------------------------------
 
-## 🚀 Cara Menjalankan Project
+## Cara Menjalankan Project
 
 ### 1. Pastikan Flutter Sudah Terinstall
 
@@ -87,26 +78,11 @@ Menjalankan di browser (web):
 
 ------------------------------------------------------------------------
 
-## 🛠 Cara Build Aplikasi
-
-### Build APK (Android)
-
-    flutter build apk
-
-### Build Web
-
-    flutter build web
-
-### Build Windows
-
-    flutter build windows
-
-------------------------------------------------------------------------
-
-## 🧪 Menjalankan Testing
+## Menjalankan Testing
 
 Untuk menjalankan unit test:
 
     flutter test
 
 ------------------------------------------------------------------------
+
